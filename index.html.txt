@@ -1,0 +1,30 @@
+<tr>
+  <td>
+  	IS 312 
+  	MGT 360 
+  	MKT 453 
+  	RTM 151B 
+  	SOM 416 
+  	</td>
+  <td>
+  	3
+  	3
+  	3
+  	2
+  	3
+  </td>
+  <td>
+  	M/W
+  	M/W
+  	Tu/Thu
+  	Sat
+  	Thu
+  </td>
+  <td>
+  	1-2:15 pm
+  	2:30-3:45 pm
+  	11:30-12:45 pm
+  	2:00-3:45 pm
+  	7:00-9:45 pm
+  </td>
+</tr>
